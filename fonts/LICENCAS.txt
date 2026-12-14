@@ -1,0 +1,4 @@
+Poppins (Indian Type Foundry) e Inter (Rasmus Andersson): SIL Open Font License 1.1.
+Uso comercial e incorporação em site permitidos. Texto da licença: https://openfontlicense.org
+Arquivos: poppins-*.woff (subconjunto latino gerado com fontTools a partir dos TTF da pasta
+propostas/am-advocacia/apresentacao-2611/fontes) e inter-*.woff2 (subconjunto latino).
