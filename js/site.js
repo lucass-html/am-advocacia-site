@@ -4,8 +4,8 @@
    - Medição (GA4 e Clarity) só carrega DEPOIS do aceite e só se o ID estiver preenchido */
 
 var CONFIG = {
-  ga4: '',        // ex.: 'G-XXXXXXXXXX'  (deixe vazio até ter o ID)
-  clarity: '',    // ex.: 'abcd1234ef'    (deixe vazio até ter o ID)
+  ga4: 'G-MZG1TLJNZK',   // GA4 (propriedade AM Advocacia, conta PureL), ligado em 21/12
+  clarity: 'zwiy59uu65', // Clarity (projeto AM Advocacia), ligado em 21/12
   whatsapp: '5583996746778',
   consentKey: 'am-consent-v1',
   consentDays: 365
