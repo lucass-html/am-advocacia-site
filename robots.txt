@@ -1,5 +1,5 @@
 # AM Advocacia Especializada na Saúde
-# Buscadores e assistentes de IA são bem-vindos (pilar GEO).
+# Buscadores e assistentes de IA são bem-vindos.
 User-agent: *
 Allow: /
 
